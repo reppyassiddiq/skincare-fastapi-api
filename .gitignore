@@ -1,0 +1,10 @@
+# Python
+venv/
+__pycache__/
+
+# Firebase secret
+*firebase-adminsdk*.json
+*.json
+
+# optional
+.env
